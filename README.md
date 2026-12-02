@@ -27,7 +27,7 @@ reasoning protocols — as specifications you can check, and systems you can run
 `Cognitive OS` · `Multi-Agent Systems` · `Agent Governance` · `Agent Security` · `Epistemology Engineering` · `Market Structure` · `Coffee Science`
 
 📍 Kamphaeng Phet, Thailand
-🌐 [Money Atlas](https://www.facebook.com/MoneyAtlas9) · ☕ [Alternative Slowbar : Roaster](https://www.facebook.com/alternative.roasters/) · 🚲 Rolling & Co. · ▶️ [YouTube](https://youtube.com/@moneyatlas911) · 🎵 [TikTok](https://www.tiktok.com/@money.atlas)
+🌐 [Money Atlas](https://www.facebook.com/MoneyAtlas9) · ☕ [Alternative Slowbar : Roaster](https://www.facebook.com/alternative.roasters/) · 🚲 [Rolling & Co.](https://www.facebook.com/share/1AQ9ESWoQt/) · ▶️ [YouTube](https://youtube.com/@moneyatlas911) · 🎵 [TikTok](https://www.tiktok.com/@money.atlas)
 
 </div>
 
@@ -230,7 +230,7 @@ The same principles, run as real businesses.
 |---|---|
 | **📊 [Money Atlas](https://www.facebook.com/MoneyAtlas9)** | Financial-intelligence content — markets, macro and geopolitics explained with stated uncertainty, not signals to follow. On [YouTube](https://youtube.com/@moneyatlas911) and [TikTok](https://www.tiktok.com/@money.atlas). |
 | **☕ [Alternative Slowbar : Roaster](https://www.facebook.com/alternative.roasters/)** | Specialty coffee roastery — single-origin Thai beans, farmer-first sourcing. |
-| **🚲 Rolling & Co.** | A coffee shop and cycling community space. |
+| **🚲 [Rolling & Co.](https://www.facebook.com/share/1AQ9ESWoQt/)** | A coffee shop and cycling community space. |
 
 ---
 
