@@ -230,7 +230,7 @@ The same principles, run as real businesses.
 |---|---|
 | **📊 [Money Atlas](https://www.facebook.com/MoneyAtlas9)** | Financial-intelligence content — markets, macro and geopolitics explained with stated uncertainty, not signals to follow. On [YouTube](https://youtube.com/@moneyatlas911) and [TikTok](https://www.tiktok.com/@money.atlas). |
 | **☕ [Alternative Slowbar : Roaster](https://www.facebook.com/alternative.roasters/)** | Specialty coffee roastery — single-origin Thai beans, farmer-first sourcing. |
-| **🚲 [Rolling & Co.](https://www.facebook.com/share/1AQ9ESWoQt/)** | A coffee shop and cycling community space. |
+| **🚲 [Rolling & Co.](https://www.facebook.com/share/1AQ9ESWoQt/)** | *Back to basics — bicycles, coffee & simple living.* A coffee shop and cycling community space in Kamphaeng Phet, Thailand ([map](https://www.google.com/maps?q=16.492450,99.518195)). |
 
 ---
 
